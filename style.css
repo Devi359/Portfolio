@@ -22,7 +22,7 @@ body::before{
 
     background-image:
         linear-gradient(rgba(5, 8, 22, 0.55), rgba(5, 8, 22, 0.55)),
-        url("images/background.avif");
+        url("background.avif");
 
     background-position: center;
     background-size: cover;
