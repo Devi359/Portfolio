@@ -77,7 +77,7 @@ flex-direction: row-reverse;
 
 }
 .hero img:hover{
-   transform: translatex(-10px);
+   transform: translatex(-15px);
 }
 .hero h1{
     font-size: 50px;
@@ -142,12 +142,12 @@ flex-direction: row-reverse;
     padding: 30px;
     background-color: #111827;
     border-radius: 12px;
-    transition: 0.3s;
+    transition: 0.4s;
     margin-bottom: 40px;
 
 }
 .about p:hover{
-    transform: translateY(-5px);
+    transform: translateY(-8px);
 }
 .about-highlights{
     display: flex;
@@ -162,10 +162,10 @@ flex-direction: row-reverse;
     padding: 10px 15px;
     line-height: 1.5;
     border-radius: 10px ;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 .about-highlights span:hover{
-     transform:translateY(-5px);
+     transform:translateY(-8px);
 }
 .education{
     min-height: auto;
@@ -189,10 +189,10 @@ flex-direction: row-reverse;
     padding: 30px;
     background-color: #111827;
     border-radius: 12px;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 .education-card:hover{
-    transform: translateY(-5px);
+    transform: translateY(-8px);
 }
 .education h3{
     font-size: 25px;
@@ -222,7 +222,7 @@ flex-direction: row-reverse;
     padding:25px;
     background-color: #111827;
     border-radius: 12px;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 .skill-category:hover{
     transform: translateY(-8px);
@@ -245,10 +245,10 @@ flex-direction: row-reverse;
     padding: 15px 25px;
     background-color: #111827;
     border-radius: 8px;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 .skills-content div:hover{
-    transform:translateY(-5px);
+    transform:translateY(-8px);
 }
 .projects{
     min-height: auto;
@@ -266,7 +266,7 @@ flex-direction: row-reverse;
     padding:25px;
     background-color: #111827;
     border-radius: 10px;
-    transition: 0.3s;
+    transition: 0.4s;
 
     display: flex;
     flex-direction: column;
@@ -310,10 +310,10 @@ flex-direction: row-reverse;
     background-color: rgb(1, 1, 49);
     padding:10px 18px;
     border-radius: 8px;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 .project-links a:hover{
-    transform: translateY(-5px);
+    transform: translateY(-8px);
     background-color: #38bdf8;
     color: black;
 }
@@ -337,7 +337,7 @@ flex-direction: row-reverse;
     background-color: #111827;
     border-radius: 12px;
     border-left: 4px solid #38bdf8;
-    transition: 0.3s;
+    transition: 0.4s;
     text-align: left;
 }
 .experience-card h3{
@@ -379,7 +379,7 @@ flex-direction: row-reverse;
     background-color: #111827;
     border-radius: 12px;
     border-top: 3px solid #38bdf8;
-    transition: 0.3s;
+    transition: 0.4s;
 
     display: flex;
     flex-direction: column;
@@ -425,14 +425,14 @@ flex-direction: row-reverse;
     background-color: rgb(12, 12, 36);
     padding:13px 20px;
     border-radius: 10px;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 .contact-content a i{
     font-size: 19px;
 }
 .contact-content a:hover{
   background-color: #38bdf8;
-    transform: translateY(-6px);
+    transform: translateY(-8px);
     color: black;
 }
 footer{
